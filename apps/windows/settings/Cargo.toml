@@ -17,8 +17,8 @@ toml_edit.workspace = true
 
 # UI 本体只在 Windows 编
 [target."cfg(windows)".dependencies]
-windows-reactor = "0.100"
-windows = { version = "0.62.2", features = [
+windows-reactor = "0.101"
+windows = { version = "0.101.0", features = [
     "Win32_Foundation",
     "Win32_Security",
     "Win32_System_Threading",
@@ -39,7 +39,7 @@ rfd = "0.17"
 [target."cfg(windows)".build-dependencies]
 winresource = "0.1.31"
 # 自包含部署 Windows App Runtime（Windows 10 上框架依赖的引导用不了，见 build.rs 与 docs\notes\windows-win10.md）
-windows-reactor-setup = "0.100"
+windows-reactor-setup = "0.101"
 
 [lints]
 workspace = true
